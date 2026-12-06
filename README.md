@@ -1,6 +1,6 @@
-# Correctness Is Not Utility: Why Threshold-Based Hidden-State Routing Fails in Adaptive RAG
 
-Official code release for the paper **"Correctness Is Not Utility: Why Threshold-Based Hidden-State Routing Fails in Adaptive RAG"** (AAAI 2027 submission).
+
+Official code release for the paper **"When Does Hidden-State Routing Help? A Self-Knowledge-Share Theory for Adaptive RAG"** (AAAI 2027 submission).
 
 ## TL;DR
 
